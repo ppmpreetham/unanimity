@@ -1,5 +1,7 @@
 # Unanimity
 
+[![Listed on Rustyard](https://rustyard.store/badge.svg)](https://rustyard.store/apps/unanimity/)
+
 Download one file over several internet connections at once.
 
 If your laptop has Wi-Fi and Ethernet, or Wi-Fi and a tethered phone, unanimity uses all of them together.
